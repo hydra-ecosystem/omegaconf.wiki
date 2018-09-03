@@ -1,4 +1,3 @@
-Welcome to the OmegaConf wiki!
 OmegaConf is a simple but powerful configuration library for Python.
 
-* [[Getting started]]
+See project [README.md](https://github.com/omry/omegaconf/blob/master/README.md) for more info.
